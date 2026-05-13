@@ -1,0 +1,29 @@
+{
+  "mode": "submit_to_finished",
+  "total_requests": 30,
+  "concurrency": 10,
+  "duration_seconds": 2.637,
+  "qps": 11.38,
+  "status_codes": {
+    "200": 30
+  },
+  "submit_latency_ms": {
+    "avg": 228.07,
+    "p50": 116.26,
+    "p95": 663.27,
+    "p99": 671.51,
+    "max": 671.51
+  },
+  "final_statuses": {
+    "finished": 30
+  },
+  "failures": [],
+  "completion_latency_ms": {
+    "avg": 780.19,
+    "p50": 653.03,
+    "p95": 1261.32,
+    "p99": 1261.37,
+    "max": 1261.37
+  },
+  "completion_timeouts": 0
+}

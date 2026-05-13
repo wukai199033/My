@@ -1,0 +1,40 @@
+FROM node:20-alpine AS admin-builder
+
+WORKDIR /app/frontend/admin
+
+COPY frontend/admin/package.json frontend/admin/package-lock.json* ./
+RUN npm ci --ignore-scripts 2>/dev/null || npm install --ignore-scripts
+
+COPY frontend/admin/ ./
+RUN npm run build
+
+
+FROM node:20-alpine AS storefront-builder
+
+WORKDIR /app/frontend/storefront
+
+COPY frontend/storefront/package.json frontend/storefront/package-lock.json* ./
+RUN npm ci --ignore-scripts 2>/dev/null || npm install --ignore-scripts
+
+COPY frontend/storefront/ ./
+RUN npm run build:h5
+
+
+FROM nginx:1.27-alpine
+
+RUN rm -f /etc/nginx/conf.d/default.conf
+
+COPY deploy/production/nginx/nginx.conf /etc/nginx/nginx.conf
+
+COPY --from=admin-builder /app/frontend/admin/dist /var/www/admin
+COPY --from=storefront-builder /app/frontend/storefront/dist/build/h5 /var/www/storefront
+
+RUN chown -R nginx:nginx /var/www/admin /var/www/storefront \
+  && chmod -R 755 /var/www/admin /var/www/storefront
+
+EXPOSE 80
+
+HEALTHCHECK --interval=15s --timeout=3s --retries=5 \
+  CMD wget -qO- http://127.0.0.1:80/ || exit 1
+
+CMD ["nginx", "-g", "daemon off;"]

@@ -1,0 +1,89 @@
+from fastapi import APIRouter
+
+from app.api.v1 import (
+    announcements,
+    access_control,
+    after_sales,
+    assets,
+    auth,
+    cart,
+    cart_orders,
+    form_submissions,
+    customer_service,
+    components,
+    customers,
+    marketing,
+    logistics_callbacks,
+    logistics,
+    logistics_settings,
+    orders,
+    order_realtime,
+    order_fulfillment_settings,
+    pages,
+    payment_configs,
+    payments,
+    points_exchange,
+    points_rules,
+    products,
+    promotions,
+    regions,
+    reviews,
+    storefront,
+    tags,
+    templates,
+    uploads,
+    user_center,
+    users,
+    exports,
+)
+
+api_router = APIRouter(prefix="/api")
+api_router.include_router(auth.router)
+api_router.include_router(access_control.router)
+api_router.include_router(announcements.router)
+api_router.include_router(users.router)
+api_router.include_router(customers.router)
+api_router.include_router(customer_service.router)
+api_router.include_router(after_sales.router)
+api_router.include_router(after_sales.admin_router)
+api_router.include_router(payment_configs.router)
+api_router.include_router(points_rules.router)
+api_router.include_router(points_exchange.settings_router)
+api_router.include_router(points_exchange.admin_router)
+api_router.include_router(order_fulfillment_settings.router)
+api_router.include_router(products.router)
+api_router.include_router(products.category_router)
+api_router.include_router(products.public_category_router)
+api_router.include_router(promotions.router)
+api_router.include_router(marketing.router)
+api_router.include_router(marketing.client_router)
+api_router.include_router(regions.router)
+api_router.include_router(reviews.router)
+api_router.include_router(reviews.admin_router)
+api_router.include_router(orders.router)
+api_router.include_router(logistics_settings.router)
+api_router.include_router(cart.router)
+api_router.include_router(cart_orders.router)
+api_router.include_router(form_submissions.router)
+api_router.include_router(storefront.router)
+api_router.include_router(points_exchange.store_router)
+api_router.include_router(logistics.router)
+api_router.include_router(logistics_callbacks.callback_router)
+api_router.include_router(logistics_callbacks.admin_router)
+api_router.include_router(logistics.ship_address_router)
+api_router.include_router(logistics.freight_template_router)
+api_router.include_router(logistics.freight_router)
+api_router.include_router(payments.router)
+api_router.include_router(payments.callback_router)
+api_router.include_router(pages.router)
+api_router.include_router(pages.admin_router)
+api_router.include_router(pages.settings_router)
+api_router.include_router(tags.router)
+api_router.include_router(templates.router)
+api_router.include_router(components.router)
+api_router.include_router(uploads.router)
+api_router.include_router(assets.router)
+api_router.include_router(user_center.router)
+api_router.include_router(user_center.member_level_router)
+api_router.include_router(exports.router)
+api_router.include_router(order_realtime.ws_router)

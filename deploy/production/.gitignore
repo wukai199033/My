@@ -1,0 +1,7 @@
+# Real deployment secrets and machine-local overrides
+.env
+backend.env
+
+# Optional backups / editor temp files
+*.bak
+*.tmp

@@ -1,0 +1,17 @@
+{
+  "total_requests": 30,
+  "concurrency": 10,
+  "duration_seconds": 1.319,
+  "qps": 22.75,
+  "status_codes": {
+    "200": 30
+  },
+  "latency_ms": {
+    "avg": 408.35,
+    "p50": 369.05,
+    "p95": 747.9,
+    "p99": 749.1,
+    "max": 749.1
+  },
+  "failures": []
+}

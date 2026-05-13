@@ -1,0 +1,21 @@
+{
+  "mode": "submit_only",
+  "total_requests": 30,
+  "concurrency": 10,
+  "duration_seconds": 0.823,
+  "qps": 36.47,
+  "status_codes": {
+    "200": 30
+  },
+  "submit_latency_ms": {
+    "avg": 249.95,
+    "p50": 174.75,
+    "p95": 571.3,
+    "p99": 571.34,
+    "max": 571.34
+  },
+  "final_statuses": {
+    "returned": 30
+  },
+  "failures": []
+}

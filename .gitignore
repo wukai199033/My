@@ -1,0 +1,15 @@
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.venv/
+.logs/
+*.egg-info/
+celerybeat-schedule
+
+frontend/storefront/.dev-h5*.log
+frontend/storefront/test-results/
+frontend/storefront/dist/
+frontend/storefront_scaffold_tmp/
+frontend/storefront_scaffold_tmp.zip
+
+*.log

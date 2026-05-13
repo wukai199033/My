@@ -1,0 +1,38 @@
+{
+  "total_requests": 30,
+  "concurrency": 10,
+  "duration_seconds": 0.588,
+  "qps": 51.02,
+  "status_codes": {
+    "400": 30
+  },
+  "latency_ms": {
+    "avg": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+  },
+  "failures": [
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400",
+    "HTTP 400"
+  ]
+}

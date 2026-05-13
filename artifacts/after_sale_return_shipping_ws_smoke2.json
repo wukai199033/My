@@ -1,0 +1,43 @@
+{
+  "mode": "submit_to_finished",
+  "total_requests": 1,
+  "concurrency": 1,
+  "duration_seconds": 20.052,
+  "qps": 0.05,
+  "completion_source": "websocket",
+  "poll_interval_seconds": 0.5,
+  "status_codes": {},
+  "submit_latency_ms": {
+    "avg": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+  },
+  "final_statuses": {},
+  "failures": [
+    ""
+  ],
+  "completion_latency_ms": {
+    "avg": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+  },
+  "completion_timeouts": 0,
+  "poll_rounds": {
+    "avg": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+  },
+  "poll_observation_delay_ms": {
+    "avg": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+  }
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=Youzan Lite FastAPI API
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/srv/youzan-backend
+EnvironmentFile=/srv/youzan-backend/.env
+ExecStart=/srv/youzan-backend/.venv/bin/gunicorn app.main:app -k uvicorn.workers.UvicornWorker -w 4 -b 0.0.0.0:8000
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

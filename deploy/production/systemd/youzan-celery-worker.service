@@ -1,0 +1,17 @@
+[Unit]
+Description=Youzan Lite Celery Worker
+After=network.target redis.service
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/srv/youzan-backend
+EnvironmentFile=/srv/youzan-backend/.env
+ExecStart=/srv/youzan-backend/.venv/bin/celery -A app.tasks.celery_app.celery_app worker --loglevel=info
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,139 @@
+{
+  "mode": "submit_to_finished",
+  "total_requests": 30,
+  "concurrency": 10,
+  "duration_seconds": 1.731,
+  "qps": 17.34,
+  "completion_source": "websocket",
+  "poll_interval_seconds": 0.5,
+  "status_codes": {
+    "200": 30
+  },
+  "submit_latency_ms": {
+    "avg": 215.96,
+    "p50": 183.9,
+    "p95": 346.34,
+    "p99": 432.2,
+    "max": 432.2
+  },
+  "final_statuses": {
+    "finished": 30
+  },
+  "failures": [],
+  "completion_latency_ms": {
+    "avg": 391.66,
+    "p50": 387.06,
+    "p95": 618.15,
+    "p99": 722.04,
+    "max": 722.04
+  },
+  "completion_timeouts": 0,
+  "poll_rounds": {
+    "avg": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+  },
+  "poll_observation_delay_ms": {
+    "avg": 0,
+    "p50": 0,
+    "p95": 0,
+    "p99": 0,
+    "max": 0
+  },
+  "pipeline_stage_metrics": {
+    "logistics_sync": {
+      "queue_wait_ms": {
+        "avg": 0.0,
+        "p50": 0.0,
+        "p95": 0.0,
+        "p99": 0.0,
+        "max": 0.0
+      },
+      "duration_ms": {
+        "avg": 10.57,
+        "p50": 3.81,
+        "p95": 45.93,
+        "p99": 83.47,
+        "max": 83.47
+      },
+      "total_ms": {
+        "avg": 10.57,
+        "p50": 3.81,
+        "p95": 45.93,
+        "p99": 83.47,
+        "max": 83.47
+      }
+    },
+    "refund": {
+      "queue_wait_ms": {
+        "avg": 8.5,
+        "p50": 4.0,
+        "p95": 38.0,
+        "p99": 40.0,
+        "max": 40.0
+      },
+      "duration_ms": {
+        "avg": 14.94,
+        "p50": 6.87,
+        "p95": 109.97,
+        "p99": 114.13,
+        "max": 114.13
+      },
+      "total_ms": {
+        "avg": 23.44,
+        "p50": 10.87,
+        "p95": 147.97,
+        "p99": 154.13,
+        "max": 154.13
+      }
+    },
+    "finalize": {
+      "queue_wait_ms": {
+        "avg": 4.37,
+        "p50": 3.0,
+        "p95": 13.0,
+        "p99": 15.0,
+        "max": 15.0
+      },
+      "duration_ms": {
+        "avg": 7.35,
+        "p50": 4.18,
+        "p95": 45.22,
+        "p99": 45.25,
+        "max": 45.25
+      },
+      "total_ms": {
+        "avg": 11.71,
+        "p50": 7.84,
+        "p95": 58.25,
+        "p99": 60.22,
+        "max": 60.22
+      }
+    },
+    "finalize_side_effects": {
+      "queue_wait_ms": {
+        "avg": 3.68,
+        "p50": 3.0,
+        "p95": 7.0,
+        "p99": 10.0,
+        "max": 10.0
+      },
+      "duration_ms": {
+        "avg": 6.22,
+        "p50": 5.48,
+        "p95": 10.06,
+        "p99": 22.67,
+        "max": 22.67
+      },
+      "total_ms": {
+        "avg": 9.89,
+        "p50": 8.54,
+        "p95": 15.06,
+        "p99": 32.67,
+        "max": 32.67
+      }
+    }
+  }
+}
